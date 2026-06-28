@@ -1,0 +1,6 @@
+@SprintFlow.WebApi_HostAddress = http://localhost:5279
+
+GET {{SprintFlow.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

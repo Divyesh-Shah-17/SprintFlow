@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "SRNUdqsmlHDh1rvcBXt741rFgI8A3FRogQNT+ir6Czk=",
+  "Source": "SprintFlow.WebApi",
+  "BasePath": "_content/SprintFlow.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,15 @@
+f:\Dev\SprintFlow\backend\SprintFlow.Application\bin\Debug\net8.0\SprintFlow.Application.deps.json
+f:\Dev\SprintFlow\backend\SprintFlow.Application\bin\Debug\net8.0\SprintFlow.Application.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Application\bin\Debug\net8.0\SprintFlow.Application.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Application\bin\Debug\net8.0\SprintFlow.Domain.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Application\bin\Debug\net8.0\SprintFlow.Domain.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.csproj.AssemblyReference.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.GeneratedMSBuildEditorConfig.editorconfig
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.AssemblyInfoInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.AssemblyInfo.cs
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.csproj.CoreCompileInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFl.5862C625.Up2Date
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\refint\SprintFlow.Application.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\SprintFlow.Application.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Application\obj\Debug\net8.0\ref\SprintFlow.Application.dll

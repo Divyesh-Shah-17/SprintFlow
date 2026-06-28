@@ -1,0 +1,11 @@
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\bin\Debug\net8.0\SprintFlow.Domain.deps.json
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\bin\Debug\net8.0\SprintFlow.Domain.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\bin\Debug\net8.0\SprintFlow.Domain.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.GeneratedMSBuildEditorConfig.editorconfig
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.AssemblyInfoInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.AssemblyInfo.cs
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.csproj.CoreCompileInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\refint\SprintFlow.Domain.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\SprintFlow.Domain.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Domain\obj\Debug\net8.0\ref\SprintFlow.Domain.dll

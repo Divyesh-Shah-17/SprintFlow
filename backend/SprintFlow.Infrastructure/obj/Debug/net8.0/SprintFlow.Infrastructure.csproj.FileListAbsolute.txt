@@ -1,0 +1,17 @@
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Infrastructure.deps.json
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Infrastructure.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Infrastructure.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Application.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Domain.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Application.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\bin\Debug\net8.0\SprintFlow.Domain.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.csproj.AssemblyReference.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.AssemblyInfoInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.AssemblyInfo.cs
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.csproj.CoreCompileInputs.cache
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFl.AFDFE145.Up2Date
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\refint\SprintFlow.Infrastructure.dll
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\SprintFlow.Infrastructure.pdb
+f:\Dev\SprintFlow\backend\SprintFlow.Infrastructure\obj\Debug\net8.0\ref\SprintFlow.Infrastructure.dll
