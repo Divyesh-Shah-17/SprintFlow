@@ -108,8 +108,3 @@ dotnet test
     npm start
     ```
 4.  Open `http://localhost:4200` in your web browser.
-
----
-
-## Strict Coding Guidelines
-All code generated in this repository adheres to a **Strict No-Comments Policy** (no `//` or `/* */` comments). The codebase is structured to be self-documenting and readable.
